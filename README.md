@@ -74,3 +74,21 @@ Business logic is vendored verbatim from the four source repos — see [VENDORED
 | `npm run db:migrate` | Apply migrations |
 | `npm run db:seed` | Load synthetic demo data |
 | `npm run db:reset` | Wipe demo DB (requires ALLOW_DB_RESET=1, refuses in production) |
+
+## Work with us
+
+Port Ops is part of a suite of port-operations tools built around the Port of Casablanca: truck appointments
+([TAS](https://github.com/eliem08/tas-casablanca)), gate automation ([GateWatch](https://github.com/eliem08/gatewatch)),
+berth and yard planning ([BerthWise](https://github.com/eliem08/berthwise)), a digital twin
+([PortTwin](https://github.com/eliem08/porttwin)), and a unified platform demo ([Port Ops](https://github.com/eliem08/port-ops-mvp)).
+
+It is offered to port authorities, terminal operators and logistics integrators as a **paid pilot**: calibration on
+your own data, integration with your terminal and gate systems, and a measured before/after on your operations.
+[Request a pilot conversation](https://github.com/eliem08/port-ops-mvp/issues/new?title=Port%20Ops%20pilot&labels=sales).
+
+## License
+
+Proprietary. Copyright (c) 2026 Ilyass Emssaad. The source is published so that prospective customers can evaluate it:
+you may run it for 30 days on test or simulated data. Any other use, including deployment on real port operations,
+needs a written agreement. See [LICENSE](LICENSE). Versions published before this change remain under the MIT licence
+they shipped with.
